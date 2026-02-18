@@ -1,0 +1,8 @@
+timestamp,url,original_verdict,user_feedback_is_correct,true_label
+2025-11-19T02:30:20.988561,https://www.securin.io/,Suspicious,False,0
+2025-11-19T02:34:00.066278,https://www.securin.io/,Suspicious,False,0
+2025-11-20T02:20:34.563747,https://www.securin.io/,Benign,True,0
+2025-11-20T13:29:45.903587,www.google.com,Benign,True,0
+2025-11-20T17:16:09.195730,www.securin.io,Benign,True,0
+2025-11-24T08:42:11.655627,https://sell-season-detected-guitar.trycloudflare.com,Phishing,True,1
+2025-11-24T13:39:11.299777,https://www.cospin.in/,Phishing,False,0
